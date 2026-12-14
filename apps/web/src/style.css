@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{font-family:Manrope,system-ui,sans-serif;color:#edf4ff;background:#0b1220;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;min-width:320px}.shell{max-width:1250px;margin:auto;padding:28px 5vw 22px}
+.topbar{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263449;padding-bottom:20px}
+.brand{font-weight:800;letter-spacing:.16em;font-size:15px}.brand-mark{color:#5eead4;font-size:22px;margin-right:9px}
+.tag,.eyebrow,.scene-label,.scene-footer,.features b,footer{font-family:'DM Mono',monospace;letter-spacing:.1em;font-size:10px;color:#8da2bd}
+.hero{display:grid;grid-template-columns:.9fr 1.1fr;gap:5vw;align-items:center;padding:68px 0 58px}
+.eyebrow{color:#5eead4}h1{font-size:clamp(48px,6vw,82px);line-height:.99;letter-spacing:-.065em;margin:20px 0}
+h1 span{color:#5eead4}.intro{color:#a8b7ca;line-height:1.8;max-width:440px;font-size:15px}
+.actions{display:flex;gap:12px;margin-top:28px}button{border:0;border-radius:7px;padding:13px 23px;background:#5eead4;color:#07131b;font-weight:800;cursor:pointer}
+button.secondary{background:#27354b;color:#eaf3ff;border:1px solid #43536b}button:disabled{opacity:.38;cursor:not-allowed}
+.status{font-size:12px;color:#5eead4;min-height:18px;margin-top:18px}.hint{font-size:11px;color:#8294aa;line-height:1.6;max-width:440px}
+.scene-card{border:1px solid #293951;background:linear-gradient(145deg,#17243a,#101827);border-radius:13px;padding:15px;box-shadow:0 25px 80px #0006}
+.scene-label{padding:5px 5px 13px}.live-dot{display:inline-block;width:7px;height:7px;background:#5eead4;border-radius:50%;margin-right:8px;box-shadow:0 0 12px #5eead4}
+.scene{height:390px;border-radius:8px;overflow:hidden;background:#101827}.scene canvas{display:block}
+.scene-footer{display:flex;justify-content:space-between;padding:13px 5px 3px;font-size:9px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;border-top:1px solid #263449;padding:28px 0}
+.features article{background:#121e30;border:1px solid #25364c;border-radius:9px;padding:20px}.features b{color:#5eead4;font-size:9px}
+.features h2{font-size:17px;margin:16px 0 8px}.features p{font-size:12px;line-height:1.7;color:#9eafc3;margin:0}
+footer{text-align:center;padding:22px 0 4px;border-top:1px solid #263449;font-size:9px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:45px 0}.scene{height:300px}.features{grid-template-columns:1fr}.tag{font-size:8px}}

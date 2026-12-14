@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+target/
+.env
+.DS_Store
+.idea/
+.vscode/
